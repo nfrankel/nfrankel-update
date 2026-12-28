@@ -26,7 +26,7 @@ jobs:
       - name: Set up Poetry
         uses: abatilo/actions-poetry@v4
         with:
-          poetry-version: 2.5.3
+          poetry-version: 2.5.4
       - name: Install dependencies via Poetry
         run: poetry install
       - name: Run mypy
